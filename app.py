@@ -11,7 +11,7 @@ ec2 = boto3.client(
 # Create EC2 instance
 response = ec2.run_instances(
     ImageId='ami-0c02fb55956c7d316',   # Amazon Linux 2 AMI (us-east-1)
-    InstanceType='t2.micro',
+    InstanceType='t3.micro',
     MinCount=1,
     MaxCount=1,
     KeyName='your-key-pair-name',       # Must exist in your AWS account
